@@ -1,0 +1,44 @@
+[0.786s] Invoking command in '/home/pol/ws_hexa/src/mobile_robot': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pol/ws_hexa/build/mobile_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pol/ws_hexa/install/mobile_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mobile_robot build --build-base /home/pol/ws_hexa/build/mobile_robot/build install --record /home/pol/ws_hexa/build/mobile_robot/install.log --single-version-externally-managed install_data
+[1.055s] running egg_info
+[1.055s] creating ../../build/mobile_robot/mobile_robot.egg-info
+[1.077s] writing ../../build/mobile_robot/mobile_robot.egg-info/PKG-INFO
+[1.077s] writing dependency_links to ../../build/mobile_robot/mobile_robot.egg-info/dependency_links.txt
+[1.078s] writing entry points to ../../build/mobile_robot/mobile_robot.egg-info/entry_points.txt
+[1.078s] writing requirements to ../../build/mobile_robot/mobile_robot.egg-info/requires.txt
+[1.078s] writing top-level names to ../../build/mobile_robot/mobile_robot.egg-info/top_level.txt
+[1.078s] writing manifest file '../../build/mobile_robot/mobile_robot.egg-info/SOURCES.txt'
+[1.121s] reading manifest file '../../build/mobile_robot/mobile_robot.egg-info/SOURCES.txt'
+[1.122s] writing manifest file '../../build/mobile_robot/mobile_robot.egg-info/SOURCES.txt'
+[1.122s] running build
+[1.122s] running build_py
+[1.122s] creating /home/pol/ws_hexa/build/mobile_robot/build
+[1.122s] creating /home/pol/ws_hexa/build/mobile_robot/build/lib
+[1.123s] creating /home/pol/ws_hexa/build/mobile_robot/build/lib/mobile_robot
+[1.123s] copying mobile_robot/__init__.py -> /home/pol/ws_hexa/build/mobile_robot/build/lib/mobile_robot
+[1.123s] copying mobile_robot/test.py -> /home/pol/ws_hexa/build/mobile_robot/build/lib/mobile_robot
+[1.123s] running install
+[1.129s] running install_lib
+[1.150s] creating /home/pol/ws_hexa/install/mobile_robot/lib/python3.12/site-packages/mobile_robot
+[1.151s] copying /home/pol/ws_hexa/build/mobile_robot/build/lib/mobile_robot/__init__.py -> /home/pol/ws_hexa/install/mobile_robot/lib/python3.12/site-packages/mobile_robot
+[1.151s] copying /home/pol/ws_hexa/build/mobile_robot/build/lib/mobile_robot/test.py -> /home/pol/ws_hexa/install/mobile_robot/lib/python3.12/site-packages/mobile_robot
+[1.151s] byte-compiling /home/pol/ws_hexa/install/mobile_robot/lib/python3.12/site-packages/mobile_robot/__init__.py to __init__.cpython-312.pyc
+[1.151s] byte-compiling /home/pol/ws_hexa/install/mobile_robot/lib/python3.12/site-packages/mobile_robot/test.py to test.cpython-312.pyc
+[1.151s] running install_data
+[1.151s] creating /home/pol/ws_hexa/install/mobile_robot/share/ament_index
+[1.152s] creating /home/pol/ws_hexa/install/mobile_robot/share/ament_index/resource_index
+[1.152s] creating /home/pol/ws_hexa/install/mobile_robot/share/ament_index/resource_index/packages
+[1.152s] copying resource/mobile_robot -> /home/pol/ws_hexa/install/mobile_robot/share/ament_index/resource_index/packages
+[1.152s] copying package.xml -> /home/pol/ws_hexa/install/mobile_robot/share/mobile_robot
+[1.152s] creating /home/pol/ws_hexa/install/mobile_robot/share/mobile_robot/launch
+[1.152s] copying launch/gazebo_model.launch.py -> /home/pol/ws_hexa/install/mobile_robot/share/mobile_robot/launch
+[1.152s] creating /home/pol/ws_hexa/install/mobile_robot/share/mobile_robot/model
+[1.152s] copying model/robot.gazebo -> /home/pol/ws_hexa/install/mobile_robot/share/mobile_robot/model
+[1.152s] copying model/robot.xacro -> /home/pol/ws_hexa/install/mobile_robot/share/mobile_robot/model
+[1.152s] creating /home/pol/ws_hexa/install/mobile_robot/share/mobile_robot/parameters
+[1.152s] copying parameters/bridge_parameters.yaml -> /home/pol/ws_hexa/install/mobile_robot/share/mobile_robot/parameters
+[1.152s] running install_egg_info
+[1.177s] Copying ../../build/mobile_robot/mobile_robot.egg-info to /home/pol/ws_hexa/install/mobile_robot/lib/python3.12/site-packages/mobile_robot-0.0.0-py3.12.egg-info
+[1.177s] running install_scripts
+[1.313s] Installing publisher script to /home/pol/ws_hexa/install/mobile_robot/lib/mobile_robot
+[1.313s] writing list of installed files to '/home/pol/ws_hexa/build/mobile_robot/install.log'
+[1.336s] Invoked command in '/home/pol/ws_hexa/src/mobile_robot' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pol/ws_hexa/build/mobile_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pol/ws_hexa/install/mobile_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mobile_robot build --build-base /home/pol/ws_hexa/build/mobile_robot/build install --record /home/pol/ws_hexa/build/mobile_robot/install.log --single-version-externally-managed install_data
